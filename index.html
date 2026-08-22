@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minimal Task Workspace</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- LOGIN CARD -->
+  <div class="glass-card auth-card" id="loginCard">
+    <h2>Welcome Back</h2>
+    <input type="text" id="loginUser" placeholder="Username">
+    <input type="password" id="loginPass" placeholder="Password">
+    <button class="btn" id="loginBtn">Login</button>
+    <p>Don't have an account? <a href="#" id="toRegister">Create Account</a></p>
+  </div>
+
+  <!-- REGISTER CARD (HIDDEN BY DEFAULT) -->
+  <div class="glass-card auth-card hidden" id="registerCard">
+    <h2>Create Account</h2>
+    <input type="text" id="regUser" placeholder="Choose Username">
+    <input type="password" id="regPass" placeholder="Choose Password">
+    <button class="btn" id="registerBtn">Register</button>
+    <p>Already have an account? <a href="#" id="toLogin">Login</a></p>
+  </div>
+
+  <!-- FULL TAB DASHBOARD CARD -->
+  <div class="glass-card full-tab-dashboard hidden" id="dashCard">
+    <div class="header">
+      <div>
+        <h2 id="welcomeText">Hello</h2>
+        <span class="sub-text">Personal Task Dashboard</span>
+      </div>
+      <button class="btn btn-danger" id="logoutBtn">Logout</button>
+    </div>
+
+    <div class="task-form">
+      <input type="text" id="taskInput" placeholder="Add a new task...">
+      <button class="btn" id="addTaskBtn">Add Task</button>
+    </div>
+
+    <!-- GRID FOR FULL TAB TASKS -->
+    <div id="taskList" class="task-grid"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
